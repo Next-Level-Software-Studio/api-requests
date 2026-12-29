@@ -1,0 +1,8 @@
+include:
+- project: 'next-level-software-studio/github-mirror-template'
+  ref: 'main'
+  file: '/mirror-to-github.yml'
+mirror_to_github:
+  variables:
+    GH_REPO: "mirror-to-github"
+    GH_SYNC_BRANCHES: "^(main|release/.*)$"
